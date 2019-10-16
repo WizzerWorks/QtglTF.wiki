@@ -1,0 +1,64 @@
+This page describes how to build and install Qt 5.13.1 from scratch.
+
+# Why do I want to do this?
+
+Using the Qt online downloader makes it difficult to construct a Qt build environment that works well with the **QTDIR** environment variable and the Coin3D build environment.
+
+# Resources 
+
+* [Qt for Linux/X11 - Building from Source](https://doc-snapshots.qt.io/qt5-5.13/linux-building.html)
+
+# Download Source
+
+Download the Qt 5.13.1 source, _qt-everywhere-src-5.13.1.tar.xz_, from [Qt Downloads](https://download.qt.io/archive/qt/5.13/5.13.1/single/).
+
+$ Extract Package
+
+The downloaded package is in the **xz** format, a lossless data compression tool. To extract the contents, do the following:
+
+~~~~
+$ xz -d qt-everywhere-src-5.13.1.tar.xz
+~~~~~
+
+This will leave the uncompressed tarball, qt-everywhere-src-5.13.1.tar. Use tar to finish unpacking the source:
+
+~~~~
+$ tar -zvf qt-everywhere-src-5.13.1.tar
+~~~~
+
+# Configure the Source
+
+~~~~
+$ cd qt-everywhere-src-5.13.1
+$ ./configure
+~~~~
+
+When asked which Qt Edition to use, select the Open Source Edition:
+
+~~~~
+Which edition of Qt do you want to use? **o**
+~~~~
+
+When asked to accept the terms of the license, select yes:
+
+~~~~
+Do you accept the terms of either license? y
+~~~~
+
+# Build the Source
+
+To build the source, simply type:
+
+~~~~
+make
+~~~~
+
+# Install Qt 5.13.1
+
+To install the build artifacts, use:
+
+~~~~
+$ make install
+~~~~
+
+Qt will be installed into '/usr/local/Qt-5.13.1'.
