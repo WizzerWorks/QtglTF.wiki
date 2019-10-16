@@ -12,7 +12,9 @@ Using the Qt online downloader makes it difficult to construct a Qt build enviro
 
 Download the Qt 5.13.1 source, _qt-everywhere-src-5.13.1.tar.xz_, from [Qt Downloads](https://download.qt.io/archive/qt/5.13/5.13.1/single/).
 
+~~~~
 $ Extract Package
+~~~~
 
 The downloaded package is in the **xz** format, a lossless data compression tool. To extract the contents, do the following:
 
@@ -20,7 +22,7 @@ The downloaded package is in the **xz** format, a lossless data compression tool
 $ xz -d qt-everywhere-src-5.13.1.tar.xz
 ~~~~~
 
-This will leave the uncompressed tarball, qt-everywhere-src-5.13.1.tar. Use tar to finish unpacking the source:
+This will leave the uncompressed tarball, _qt-everywhere-src-5.13.1.tar_. Use **tar** to finish unpacking the source:
 
 ~~~~
 $ tar -zvf qt-everywhere-src-5.13.1.tar
@@ -58,7 +60,7 @@ make
 To install the build artifacts, use:
 
 ~~~~
-$ make install
+$ sudo make install
 ~~~~
 
 Qt will be installed into '/usr/local/Qt-5.13.1'.
