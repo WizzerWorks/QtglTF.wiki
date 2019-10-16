@@ -12,9 +12,7 @@ Using the Qt online downloader makes it difficult to construct a Qt build enviro
 
 Download the Qt 5.13.1 source, _qt-everywhere-src-5.13.1.tar.xz_, from [Qt Downloads](https://download.qt.io/archive/qt/5.13/5.13.1/single/).
 
-~~~~
-$ Extract Package
-~~~~
+# Extract Package
 
 The downloaded package is in the **xz** format, a lossless data compression tool. To extract the contents, do the following:
 
@@ -44,8 +42,10 @@ Which edition of Qt do you want to use? **o**
 When asked to accept the terms of the license, select yes:
 
 ~~~~
-Do you accept the terms of either license? y
+Do you accept the terms of either license? **y**
 ~~~~
+
+> **Note:** Later, if you need to reconfigure and rebuild Qt from the same location, ensure that all traces of the previous configuration are removed. To do so, from the build directory, type _make confclean_ before running configure again.
 
 # Build the Source
 
@@ -64,3 +64,20 @@ $ sudo make install
 ~~~~
 
 Qt will be installed into '/usr/local/Qt-5.13.1'.
+
+# Set Environment Variables
+
+Update your PATH to reference the installed Qt tools:
+
+~~~~
+PATH=/usr/local/Qt-5.13.1/bin:$PATH
+export PATH
+~~~~
+
+# Build the Documentation
+
+To build the documentation, use:
+
+~~~~
+$ make docs
+~~~~
