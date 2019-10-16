@@ -24,4 +24,4 @@ Instructions for building and installing Qt 5.13.1 can be found the [Building Qt
 
 ### Install QtCreator
 
-Once Qt 5.13.1 is successfully installed, then QtCreator should be built and installed using instructions found on the [Building QtCreator from Scratch].
+Once Qt 5.13.1 is successfully installed, then QtCreator should be built and installed using instructions found on the [Building QtCreator From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-QtCreator-From-Scratch) wiki page.
