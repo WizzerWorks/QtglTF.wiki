@@ -5,6 +5,10 @@ This page describes how to build and install QtCreator version 4.10 from scratch
 * Building Qt Creator from  Git: https://wiki.qt.io/Building_Qt_Creator_from_Git
 * Github Source: https://github.com/qt-creator/qt-creator/tree/4.10
 
+# Dependencies
+
+Make sure to build Qt 5.13.1 first. Instructions can be found on the [Building Qt 5.13.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
+
 # Download the Source
 
 ~~~~
