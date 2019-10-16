@@ -38,7 +38,7 @@ $ make qmake_all
 $ make
 ~~~~
 
-The binaries are located in _qt-creator-build/bin_ directory
+The binaries are located in the _qt-creator-build/bin_ directory
 
 # Installing QtCreator
 
