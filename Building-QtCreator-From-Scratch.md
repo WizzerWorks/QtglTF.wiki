@@ -1,4 +1,4 @@
-This page describes how to build and install QtCreator version 4.10 from scratch.
+This page describes how to build and install QtCreator version 4.10 from scratch. These instructions are for the Ubuntu 18.04 LTS 64-bit platform.
 
 # Resources
 
