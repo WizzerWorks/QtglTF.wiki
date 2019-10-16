@@ -1,5 +1,10 @@
 This page describes how to build and install QtCreator version 4.10 from scratch.
 
+# Resources
+
+* Building Qt Creator from  Git: https://wiki.qt.io/Building_Qt_Creator_from_Git
+* Github Source: https://github.com/qt-creator/qt-creator/tree/4.10
+
 # Download the Source
 
 ~~~~
@@ -22,5 +27,5 @@ $ git checkout -b 4.10
 $ cd <workarea>
 $ mkdir qt-creator-build
 $ cd qt_creator-build
-$ cmake ../qt-creator
+$ qmake ../qt-creator/qtcreator.pro
 ~~~~
