@@ -7,7 +7,7 @@ $ cd <workarea>
 $ git clone https://github.com/qt-creator/qt-creator.git
 ~~~~
 
-Where <workarea> is the directory where you will be building from.
+Where **workarea** is the directory where you will be building from.
 
 Change the branch to version 4.10:
 
