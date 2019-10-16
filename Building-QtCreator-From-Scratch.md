@@ -23,9 +23,23 @@ $ git checkout -b 4.10
 
 # Build the Source
 
+To build the QtCreator source, do the following:
+
 ~~~~
 $ cd <workarea>
 $ mkdir qt-creator-build
 $ cd qt_creator-build
 $ qmake ../qt-creator/qtcreator.pro
+$ make qmake_all
+$ make
+~~~~
+
+The binaries are located in _qt-creator-build/bin_ directory
+
+# Installing QtCreator
+
+To install QtCreator, simply do:
+
+~~~~
+$ sudo make install
 ~~~~
