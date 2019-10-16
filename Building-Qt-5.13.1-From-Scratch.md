@@ -36,13 +36,13 @@ $ ./configure
 When asked which Qt Edition to use, select the Open Source Edition:
 
 ~~~~
-Which edition of Qt do you want to use? **o**
+Which edition of Qt do you want to use? o
 ~~~~
 
 When asked to accept the terms of the license, select yes:
 
 ~~~~
-Do you accept the terms of either license? **y**
+Do you accept the terms of either license? y
 ~~~~
 
 > **Note:** Later, if you need to reconfigure and rebuild Qt from the same location, ensure that all traces of the previous configuration are removed. To do so, from the build directory, type _make confclean_ before running configure again.
@@ -52,7 +52,7 @@ Do you accept the terms of either license? **y**
 To build the source, simply type:
 
 ~~~~
-make
+$ make
 ~~~~
 
 # Install Qt 5.13.1
