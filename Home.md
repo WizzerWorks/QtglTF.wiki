@@ -20,4 +20,4 @@ Install the following packages:
 
 ## Install Qt 5.13.1
 
-TBD
+Instructions for building and installing Qt 5.13.1 can be found the [Building Qt 15.3.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
