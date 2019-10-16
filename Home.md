@@ -21,3 +21,7 @@ Install the following packages:
 ## Install Qt 5.13.1
 
 Instructions for building and installing Qt 5.13.1 can be found the [Building Qt 15.3.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
+
+### Install QtCreator
+
+Once Qt 5.13.1 is successfully installed, then QtCreator should be built and installed using instructions found on the [Building QtCreator from Scratch].
