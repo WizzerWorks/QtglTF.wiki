@@ -23,7 +23,7 @@ $ xz -d qt-everywhere-src-5.13.1.tar.xz
 This will leave the uncompressed tarball, _qt-everywhere-src-5.13.1.tar_. Use **tar** to finish unpacking the source:
 
 ~~~~
-$ tar -zvf qt-everywhere-src-5.13.1.tar
+$ tar -xvf qt-everywhere-src-5.13.1.tar
 ~~~~
 
 # Configure the Source
