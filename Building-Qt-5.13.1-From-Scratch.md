@@ -2,7 +2,7 @@ This page describes how to build and install Qt 5.13.1 from scratch.
 
 # Why do I want to do this?
 
-Using the Qt online downloader makes it difficult to construct a Qt build environment that works well with the **QTDIR** environment variable and the Coin3D build environment.
+Using the online downloader to install Qt 5.13.1 makes it difficult to construct a Qt build environment that works well with the **QTDIR** environment variable used to build Qt applications.
 
 # Resources 
 
