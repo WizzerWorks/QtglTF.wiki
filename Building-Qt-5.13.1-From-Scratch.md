@@ -1,4 +1,4 @@
-This page describes how to build and install Qt 5.13.1 from scratch.
+This page describes how to build and install Qt 5.13.1 from scratch. These instructions are for the Ubuntu 18.04 LTS 64-bit platform.
 
 # Why do I want to do this?
 
