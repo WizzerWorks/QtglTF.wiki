@@ -9,6 +9,14 @@ Using the online installer to install Qt 5.13.1 makes it difficult to construct 
 * [Qt for X11 Requirements](https://doc-snapshots.qt.io/qt5-5.13/linux-requirements.html)
 * [Qt for Linux/X11 - Building from Source](https://doc-snapshots.qt.io/qt5-5.13/linux-building.html)
 
+# Dependencies
+
+Install the following Linux packages:
+
+~~~~
+sudo apt-get install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev libxkbcommon-x11-dev
+~~~~
+
 # Download Source
 
 Download the Qt 5.13.1 source, _qt-everywhere-src-5.13.1.tar.xz_, from [Qt Downloads](https://download.qt.io/archive/qt/5.13/5.13.1/single/).
