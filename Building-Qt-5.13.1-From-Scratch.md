@@ -6,6 +6,7 @@ Using the online installer to install Qt 5.13.1 makes it difficult to construct 
 
 # Resources 
 
+* [Qt for X11 Requirements](https://doc-snapshots.qt.io/qt5-5.13/linux-requirements.html)
 * [Qt for Linux/X11 - Building from Source](https://doc-snapshots.qt.io/qt5-5.13/linux-building.html)
 
 # Download Source
