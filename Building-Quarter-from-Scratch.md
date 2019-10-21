@@ -17,7 +17,7 @@ $ sudo apt-get install mercurial
 
 ## Install Qt
 
-Instructions for installing Qt 5.13.1 can be found on the 
+Instructions for installing Qt 5.13.1 can be found on the [Building Qt 5.13.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
 
 # Download Source
 
