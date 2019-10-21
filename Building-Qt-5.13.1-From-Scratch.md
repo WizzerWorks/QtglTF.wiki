@@ -2,7 +2,7 @@ This page describes how to build and install Qt 5.13.1 from scratch. These instr
 
 # Why do I want to do this?
 
-Using the online installer to install Qt 5.13.1 makes it difficult to construct a Qt build environment that works well with the **QTDIR** environment variable used to build Qt applications. It is unclear what directory QTDIR is supposed to reference when the online insaller is used. Building the source from scratch makes it easier to control how and where Qt 5.13.1 is installed.
+Using the online installer to install Qt 5.13.1 makes it difficult to construct a Qt build environment that works well with the **QTDIR** environment variable used to build Qt applications. It is unclear what directory QTDIR is supposed to reference when the online installer is used. Building the source from scratch makes it easier to control how and where Qt 5.13.1 is installed.
 
 # Resources 
 
