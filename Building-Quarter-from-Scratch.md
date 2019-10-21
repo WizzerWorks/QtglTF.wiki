@@ -7,18 +7,24 @@ This page describes how to build Quarter for the Ubuntu 18.04 LTS 64-bit platfor
 
 # Dependencies
 
+## Install Mercurial
+
 Mercurial is required to download the Quarter source.
 
 ~~~~
 $ sudo apt-get install mercurial
 ~~~~
 
+## Install Qt
+
+Instructions for installing Qt 5.13.1 can be found on the 
+
 # Download Source
 
 Download the source by using:
 
 ~~~~
-hg clone https://bitbucket.org/Coin3D/quarter quarter
+$ hg clone https://bitbucket.org/Coin3D/quarter quarter
 ~~~~
 
 # Build Source
@@ -35,3 +41,5 @@ To install Quarter, do the following:
 ~~~~
 $ sudo make install
 ~~~~
+
+_**libQuarter.so**_ will be installed in _/usr/local/lib_.
