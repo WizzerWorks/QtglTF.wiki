@@ -34,6 +34,26 @@ $ cmake -Hquarter -Bquarter_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/us
 $ make
 ~~~~
 
+You may see the following warning, but it may be ignored if you don't plan on using the Spacenav functionality.
+
+~~~~
+CMake Warning at CMakeLists.txt:90 (find_package):
+  By not providing "FindSpacenav.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Spacenav",
+  but CMake did not find one.
+
+  Could not find a package configuration file provided by "Spacenav" with any
+  of the following names:
+
+    SpacenavConfig.cmake
+    spacenav-config.cmake
+
+  Add the installation prefix of "Spacenav" to CMAKE_PREFIX_PATH or set
+  "Spacenav_DIR" to a directory containing one of the above files.  If
+  "Spacenav" provides a separate development package or SDK, be sure it has
+  been installed.
+~~~~
+
 # Install Quarter
 
 To install Quarter, do the following:
