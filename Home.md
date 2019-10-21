@@ -16,7 +16,9 @@ These instructions are used to build QtglTF on an Ubuntu 18.04.3 LTS 64-bit plat
 
 Install the following packages:
 
-`sudo apt-get install build-essential libgl1-mesa-dev`
+~~~~
+$ sudo apt-get install build-essential libgl1-mesa-dev
+~~~~
 
 ## Install Qt 5.13.1
 
