@@ -5,7 +5,8 @@ This page provides information for building and using the QtglTF widget.
 glTF™ (GL Transmission Format) is a specification for the transmission and loading of 3D scenes and models by applications.
 
 * Khronos Web Site: https://www.khronos.org/gltf  
-* glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/master/specification/1.0
+* glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/main/specification/1.0
+* glTF 2.0 Specification: https://github.com/KhronosGroup/glTF/tree/main/specification/2.0
 * gltTF Sample Models: https://github.com/KhronosGroup/glTF-Sample-Models
 
 # Dependencies
