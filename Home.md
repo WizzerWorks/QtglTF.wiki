@@ -1,5 +1,14 @@
 This page provides information for building and using the QtglTF widget.
 
+## Table of Contents
+* [glTF Resources](#gltf-resources)
+* [Dependencies](#dependencies)
+  * [Ubuntu Dependencies](#ubuntu-dependencies)
+  * [Install Qt5](#install-qt5)
+    * [Add Missing Examples](#add-missing-examples)
+  * [Build and Install Qt from Source \[Optional\]](#build-and-install-qt-from-source-[optional])
+    * [Install QtCreator](#install-qtcreator)
+
 # glTF Resources
 
 glTF™ (GL Transmission Format) is a specification for the transmission and loading of 3D scenes and models by applications.
@@ -21,7 +30,11 @@ Install the following packages:
 $ sudo apt-get install build-essential libgl1-mesa-dev
 ~~~~
 
-## Install Qt v5
+## Install Qt5
+
+There are two options for installing Qt5
+1. Install Qt using _apt_
+2. Build and install Qt from source code
 
 ### Install Qt Using apt
 
