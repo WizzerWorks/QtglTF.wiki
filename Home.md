@@ -9,6 +9,7 @@ This page provides information for building and using the QtglTF widget.
       * [Add Missing Examples](#add-missing-examples)
     * [Build and Install Qt from Source [Optional]](#build-and-install-qt-from-source-optional)
       * [Install QtCreator](#install-qtcreator)
+* [Build Instructions](#build-instructions)
 
 # glTF Resources
 
@@ -62,3 +63,7 @@ Instructions for building and installing Qt 5.13.1 can be found the [Building Qt
 #### Install QtCreator
 
 Once Qt 5.13.1 is successfully installed, then QtCreator should be built and installed using instructions found on the [Building QtCreator From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-QtCreator-From-Scratch) wiki page.
+
+# Build Instructions
+
+Build instructions can be found at [Build Instructions for Linux Platform](https://github.com/WizzerWorks/QtglTF/wiki/Build-Instructions-for-Linux-Platform)
