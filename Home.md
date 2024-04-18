@@ -13,7 +13,7 @@ glTF™ (GL Transmission Format) is a specification for the transmission and loa
 
 ## Ubuntu Dependencies
 
-These instructions are used to build QtglTF on an Ubuntu 18.04.3 LTS 64-bit platform.
+These instructions are used to build QtglTF on an Ubuntu 22.04.3 LTS 64-bit platform.
 
 Install the following packages:
 
@@ -21,10 +21,28 @@ Install the following packages:
 $ sudo apt-get install build-essential libgl1-mesa-dev
 ~~~~
 
-## Install Qt 5.13.1
+## Install Qt v5
+
+### Install Qt Using apt
+
+To download the qt components using _apt_, do the following:
+
+~~~~~
+sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake
+~~~~~
+
+### Add Missing Examples
+
+The QtCreator installation does not install example code and documentation. So, do the following:
+
+~~~~~
+sudo apt-get install qtbase5-examples qtbase5-doc-html qt5-doc qt5-doc-html
+~~~~~
+
+### Build and Install Qt from Source
 
 Instructions for building and installing Qt 5.13.1 can be found the [Building Qt 15.3.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
 
-### Install QtCreator
+#### Install QtCreator
 
 Once Qt 5.13.1 is successfully installed, then QtCreator should be built and installed using instructions found on the [Building QtCreator From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-QtCreator-From-Scratch) wiki page.
