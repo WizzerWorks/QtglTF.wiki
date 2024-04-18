@@ -31,7 +31,7 @@ To download the qt components using _apt_, do the following:
 sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake
 ~~~~~
 
-### Add Missing Examples
+#### Add Missing Examples
 
 The QtCreator installation does not install example code and documentation. So, do the following:
 
@@ -39,7 +39,9 @@ The QtCreator installation does not install example code and documentation. So, 
 sudo apt-get install qtbase5-examples qtbase5-doc-html qt5-doc qt5-doc-html
 ~~~~~
 
-### Build and Install Qt from Source
+### Build and Install Qt from Source [Optional]
+
+Instead of using _apt_ to install the Qt5 binaries, you can download and build the source from scratch.
 
 Instructions for building and installing Qt 5.13.1 can be found the [Building Qt 15.3.1 From Scratch](https://github.com/WizzerWorks/QtglTF/wiki/Building-Qt-5.13.1-From-Scratch) wiki page.
 
