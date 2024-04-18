@@ -7,7 +7,7 @@ This page provides information for building and using the QtglTF widget.
   * [Install Qt5](#install-qt5)
     * [Install Qt Using apt](#install-qt-using-apt)
       * [Add Missing Examples](#add-missing-examples)
-    * [Build and Install Qt from Source [Optional]](#)
+    * [Build and Install Qt from Source [Optional]](#build-and-install-qt-from-source-optional)
       * [Install QtCreator](#install-qtcreator)
 
 # glTF Resources
