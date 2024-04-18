@@ -43,7 +43,7 @@ There are two options for installing Qt5
 To download the qt components using _apt_, do the following:
 
 ~~~~~
-sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake
+sudo apt install -y qtcreator qtbase5-dev qt5-qmake qttools5-dev cmake
 ~~~~~
 
 #### Add Missing Examples
