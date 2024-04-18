@@ -5,9 +5,10 @@ This page provides information for building and using the QtglTF widget.
 * [Dependencies](#dependencies)
   * [Ubuntu Dependencies](#ubuntu-dependencies)
   * [Install Qt5](#install-qt5)
-    * [Add Missing Examples](#add-missing-examples)
-  * [Build and Install Qt from Source \[Optional\]](#build-and-install-qt-from-source-[optional])
-    * [Install QtCreator](#install-qtcreator)
+    * [Install Qt Using apt](#install-qt-using-apt)
+      * [Add Missing Examples](#add-missing-examples)
+    * [Build and Install Qt from Source \[Optional\]](#build-and-install-qt-from-source-[optional])
+      * [Install QtCreator](#install-qtcreator)
 
 # glTF Resources
 
