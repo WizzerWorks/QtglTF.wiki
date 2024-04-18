@@ -1,4 +1,4 @@
-This page provides instrutions for building the QtglTF widget.
+This page provides instrutions for building the QtglTF widget on the Linux platform.
 
 # Download Source
 
